@@ -28,7 +28,7 @@ Debian-based distros, and it is part of my software-engineering portfolio.
 
 | Boot menu | Loading screen |
 |---|---|
-| ![Boot menu](previews/menu-bars.png) | ![Loading screen](previews/loading-screen.png) |
+| ![Boot menu](previews/menu-bars.png) | ![Loading screen](previews/loading-preview.png) |
 
 ## Files
 
