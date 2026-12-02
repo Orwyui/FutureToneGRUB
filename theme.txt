@@ -1,0 +1,55 @@
+# FutureToneGRUB theme
+
+title-text: ""
+desktop-image: "diva-grub-bars.png"
+desktop-color: "#000000"
+
+# Text on bar 1 (decoration)
++ label {
+  left = 385
+  top = 208
+  width = 330
+  height = 28
+  text = "Choose your OS"
+  font = "Renogare Regular 20"
+  color = "#45403c"
+  align = "left"
+}
+
+# The 4 boot entries, on bars 2 to 5
++ boot_menu {
+  left = 356
+  top = 340
+  width = 406
+  height = 660
+  item_font = "Renogare Regular 20"
+  item_color = "#45403c"
+  selected_item_color = "#e91e8c"
+  icon_width = 0
+  icon_height = 0
+  item_icon_space = 0
+  item_height = 80
+  item_spacing = 80
+  selected_item_pixmap_style = "divasel_*.png"
+}
+
+# Countdown
++ label {
+  id = "__timeout__"
+  left = 48
+  top = 972
+  width = 400
+  height = 28
+  text = "Automatic boot in %d seconds"
+  font = "Renogare Regular 20"
+  color = "#ffffff"
+  align = "left"
+}
+
+# Box for "Loading Linux..." messages (bottom-left, small)
+terminal-box: "terminal_box_*.png"
+terminal-border: "0"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
