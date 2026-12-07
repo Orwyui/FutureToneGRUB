@@ -1,34 +1,20 @@
-# FutureToneGRUB
 
-> A fan-made GRUB2 boot menu and "NOW LOADING" splash for Linux, inspired by
-> *Hatsune Miku: Project DIVA Future Tone*. Made for Parrot OS at 1920x1080.
+  <h1 align="center">Hatsune Miku: Future Tone GRUB Theme</h1>
 
-## Overview
+  <p align="center">
+    A <em>Project DIVA Future Tone</em> inspired GRUB2 bootloader theme for Parrot OS & Debian-based Linux distros.
+    <br />
+    <a href="#preview"><strong>View Screenshots »</strong></a>
+    <br />
+<p align="center">
+  <a href="#requirements">Requirements</a>
+  ·
+  <a href="#known-issues">Known issues</a>
+  ·
+  <a href="#installation-parrot-os--debian-based">Installation</a>
+</p>
 
-I built FutureToneGRUB purely out of love for the game (*por amor al arte*).
-I couldn't find a good Project DIVA GRUB theme anywhere, so I made one and I'm
-sharing it to give something back to the Linux customization and Vocaloid
-communities. It is non-commercial, it works with GRUB2 on Parrot OS and other
-Debian-based distros, and it is part of my software-engineering portfolio.
-The layout and artwork edits were made by hand in Clip Studio Paint.
-
-## Features
-
-- **Song-select style boot menu** (`theme.txt` + `diva-grub-bars.png`): a
-  pre-styled menu modeled after the Future Tone song-select screen. The staggered
-  bars and icons are part of the background, and GRUB's entries line up on top of
-  them.
-- **Two "NOW LOADING... Booting your system" screens** with Vocaloid
-  silhouettes and PlayStation-style geometric motifs. You choose one:
-  `loading-screen.png` (option 1) or `loading-screen-2.png` (option 2). They
-  appear when you press Enter on a boot entry.
-- **Helper dialogue box** ("Did you know you can always press **C** to access the
-  terminal or **E** to access your EFI settings!") and a keyboard legend
-  (**↑↓ Select / ⏎ Boot**), built into the menu artwork.
-- Glowing selection outline, full-screen text-mode settings, UEFI and
-  dual-boot friendly.
-
-## Screenshots / Previews
+## Latest Screenshots
 
 ### Boot menu
 
@@ -37,7 +23,7 @@ The layout and artwork edits were made by hand in Clip Studio Paint.
 The preview shows the background artwork. On your screen GRUB draws your boot
 entries on top of the bars.
 
-### "NOW LOADING" screen: pick the one you like
+### NOW LOADING screen: pick the one you like
 
 | Option 1 | Option 2 |
 |---|---|
@@ -46,23 +32,6 @@ entries on top of the bars.
 > **Note:** I know the black bars on the second loading screen aren't the
 > prettiest. I'll fix them in a future update.
 
-## Artwork files
-
-The theme needs these images. They are made from artwork owned by third
-parties (see [Credits & Legal Disclaimer](#credits--legal-disclaimer)), so
-**check whether they are included in this repository** before you install.
-If they are missing, add your own 1920x1080 PNGs with these names:
-
-| File | Used for |
-|------|----------|
-| `diva-grub-bars.png` | Menu background for `theme.txt` (five empty bars) |
-| `loading-screen.png` | NOW LOADING screen, option 1 |
-| `loading-screen-2.png` | NOW LOADING screen, option 2 |
-
-Tips for your own images: leave the menu bars empty (GRUB draws the text), and
-keep the top-left corner of the loading screen dark and plain, because GRUB
-prints its "Loading Linux..." lines there.
-
 ## Requirements
 
 - GRUB 2 on a Debian-based distro (tested on Parrot OS, UEFI, dual boot).
@@ -70,16 +39,24 @@ prints its "Loading Linux..." lines there.
   that size, so on other resolutions the entries will not line up with the bars.
   A version for other resolutions may come later.
 
-## Known issues (v1.0)
+## Known issues
 
 - The black bars on the second "NOW LOADING" screen need a redo. I'll fix them in
   a future update.
-- Long entry names (for example "Windows Boot Manager (on /dev/...)") are clipped
+- Long entry names (for example, "Windows Boot Manager (on /dev/...)") are clipped
   to the menu width.
+
+- For now I have tested this theme only on Debian and Parrot OS. It may work in other distros, but I can't guarantee it either way. If you encounter any issues regarding the theme, please open an issue, and I'll try my best to respond ASAP with a solution.
+
+- I'm still testing this in other distros 
+
 
 ## Installation (Parrot OS / Debian-based)
 
-Tested on Parrot OS with GRUB 2 on UEFI, dual-booting Windows, 1920x1080 screen.
+First things first: before installing, always back up your `/etc/default/grub` file before modifying bootloader configurations.
+
+Now let's start the installation process:
+
 
 1. **Get the project**
 
@@ -125,6 +102,30 @@ Tested on Parrot OS with GRUB 2 on UEFI, dual-booting Windows, 1920x1080 screen.
    ```
 
    `update-grub` should print `Found theme: /boot/grub/themes/FutureToneGRUB/theme.txt`.
+
+
+
+
+
+
+## Artwork files
+
+The theme needs these images. They are made from artwork owned by third
+parties (see [Credits & Legal Disclaimer](#credits--legal-disclaimer)), so
+**check whether they are included in this repository** before you install.
+If they are missing, add your own 1920x1080 PNGs with these names:
+
+| File | Used for |
+|------|----------|
+| `diva-grub-bars.png` | Menu background for `theme.txt` (five empty bars) |
+| `loading-screen.png` | NOW LOADING screen, option 1 |
+| `loading-screen-2.png` | NOW LOADING screen, option 2 |
+
+Tips: if you want to use your own images leave the menu bars empty (GRUB draws the text), and
+keep the top-left corner of the loading screen dark and plain, because GRUB
+prints its "Loading Linux..." lines there.
+
+
 
 ## Customization tips
 
@@ -210,4 +211,6 @@ issue and I'll respond promptly.
 Made with love for the Linux and Vocaloid communities. If it helped you, a star on the
 repo makes my day. ♪
 
-— [Orwyui](https://github.com/Orwyui)
+
+
+- [![Orwyui](https://shields.io)](https://github.com/Orwyui)
