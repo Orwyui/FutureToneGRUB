@@ -1,4 +1,6 @@
 # FutureToneGRUB theme
+# Made for 1920x1080. The bars, icons and speech bubble are part of
+# diva-grub-bars.png; GRUB only draws the text below on top of it.
 
 title-text: ""
 desktop-image: "diva-grub-bars.png"
@@ -33,7 +35,7 @@ desktop-color: "#000000"
   selected_item_pixmap_style = "divasel_*.png"
 }
 
-# Countdown
+# Countdown (bottom-left)
 + label {
   id = "__timeout__"
   left = 48
@@ -46,7 +48,7 @@ desktop-color: "#000000"
   align = "left"
 }
 
-# Box for "Loading Linux..." messages (bottom-left, small)
+# Box behind the "Loading Linux..." messages after you press Enter
 terminal-box: "terminal_box_*.png"
 terminal-border: "0"
 terminal-left: "0"
