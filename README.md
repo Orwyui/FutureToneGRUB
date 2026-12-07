@@ -61,8 +61,8 @@ Now let's start the installation process:
 1. **Get the project**
 
    ```bash
-   git clone https://github.com/Orwyui/Hatsune-Miku-Future-Tone-GRUB-THEME.git
-   cd Hatsune-Miku-Future-Tone-GRUB-THEME
+   git clone https://github.com/Orwyui/FutureToneGRUB.git
+   cd FutureToneGRUB
    ```
 
 2. **Add the artwork** (see above) into this folder if it isn't already there.
