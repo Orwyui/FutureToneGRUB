@@ -1,19 +1,18 @@
-# System and editor junk
 .DS_Store
 .directory
 *~
 *.bak
 
-# Clip Studio project files
+
 *.clip
 
-# Third-party artwork: shipped in the GitHub Release, not in the repo
+
 /diva-grub-bars.png
 /loading-screen.png
 /loading-screen-2.png
 
-# Release archives (uploaded to GitHub Releases instead)
+
 *.tar.gz
 
-# Leftover local copy inside the repo folder
+
 /FutureToneGRUB/
