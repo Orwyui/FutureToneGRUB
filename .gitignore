@@ -1,18 +1,16 @@
+# OS and file manager metadata (macOS / KDE Dolphin)
 .DS_Store
 .directory
+Thumbs.db
+
+# Backups and temporary files
 *~
 *.bak
+*.swp
 
-
+# Raw art source files (Clip Studio Paint)
 *.clip
 
-
-/diva-grub-bars.png
-/loading-screen.png
-/loading-screen-2.png
-
-
+# Release archives and local test build folders
 *.tar.gz
-
-
 /FutureToneGRUB/
